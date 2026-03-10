@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate | Kennedy Runyora</title>
+  <style>
+    :root {
+      --bg: #efe7dc;
+      --paper: rgba(252, 248, 242, 0.9);
+      --ink: #201915;
+      --muted: #6f665f;
+      --accent: #b44f21;
+      --line: rgba(32, 25, 21, 0.1);
+      --shadow: 0 24px 70px rgba(64, 37, 20, 0.12);
+      --title-font: "Georgia", "Times New Roman", serif;
+      --body-font: "Trebuchet MS", "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--body-font);
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(180, 79, 33, 0.15), transparent 26%),
+        linear-gradient(135deg, #efe5d7 0%, #f7f1e8 45%, #ece5dc 100%);
+      min-height: 100vh;
+    }
+
+    .shell {
+      width: min(1120px, calc(100% - 32px));
+      margin: 24px auto 48px;
+    }
+
+    .panel {
+      background: var(--paper);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow);
+      border-radius: 28px;
+      padding: 28px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--title-font);
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      line-height: 1;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #fff8f0;
+      border-color: var(--ink);
+    }
+
+    .viewer {
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      overflow: hidden;
+      background: #ffffff;
+      min-height: 72vh;
+    }
+
+    iframe {
+      width: 100%;
+      height: 72vh;
+      border: 0;
+      display: block;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .meta-card {
+      background: rgba(255, 255, 255, 0.55);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 16px;
+    }
+
+    .meta-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-family: var(--title-font);
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 800px) {
+      .meta {
+        grid-template-columns: 1fr;
+      }
+
+      .panel {
+        padding: 20px;
+      }
+
+      iframe,
+      .viewer {
+        min-height: 60vh;
+        height: 60vh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="panel">
+      <div class="topbar">
+        <div>
+          <h1>Certificate</h1>
+          <p>GoTranscript professional certificate for Kennedy Runyora.</p>
+        </div>
+        <a class="btn" href="cert.html">Back to portfolio</a>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="worker-certificate-3.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+        <a class="btn" href="worker-certificate-3.pdf" download>Download certificate</a>
+      </div>
+
+      <div class="viewer">
+        <iframe src="worker-certificate-3.pdf" title="GoTranscript certificate"></iframe>
+      </div>
+
+      <div class="meta">
+        <div class="meta-card">
+          <strong>Holder</strong>
+          <p>Kennedy Runyora</p>
+        </div>
+        <div class="meta-card">
+          <strong>Issued</strong>
+          <p>March 9, 2026</p>
+        </div>
+        <div class="meta-card">
+          <strong>Type</strong>
+          <p>Professional transcription certificate</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
